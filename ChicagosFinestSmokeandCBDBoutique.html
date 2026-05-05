@@ -1,0 +1,897 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Dispo | CBD Dispensary & Smoke Shop Chicago IL | 872-222-1326</title>
+<meta name="description" content="Dispo — Chicago's premier CBD dispensary, smoke shop & vape boutique at 4140 N Milwaukee Ave. CBD, Delta 8, kratom, glass, vapes & more. Open daily 9AM–3AM. Call 872-222-1326."/>
+<link rel="canonical" href="https://dispoboutique.com"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,600&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"Store",
+      "@id":"https://dispoboutique.com/#chicago",
+      "name":"Dispo",
+      "url":"https://dispoboutique.com",
+      "telephone":"872-222-1326",
+      "address":{
+        "@type":"PostalAddress",
+        "streetAddress":"4140 N Milwaukee Ave",
+        "addressLocality":"Chicago",
+        "addressRegion":"IL",
+        "postalCode":"60641",
+        "addressCountry":"US"
+      },
+      "openingHours":"Mo-Su 09:00-03:00",
+      "paymentAccepted":"Cash, Credit Card",
+      "areaServed":"Chicago, IL",
+      "sameAs":["https://www.google.com/maps?cid=14585417309956909942"]
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {"@type":"Question","name":"What products does Dispo sell in Chicago?","acceptedAnswer":{"@type":"Answer","text":"Dispo carries CBD products, Delta 8, kratom, glass pipes, bongs, dab rigs, disposable vapes, vape juice, rolling papers, hookah supplies, and premium cannabis accessories at 4140 N Milwaukee Ave, Chicago, IL."}},
+        {"@type":"Question","name":"What are Dispo's hours in Chicago?","acceptedAnswer":{"@type":"Answer","text":"Dispo is open Monday through Sunday, 9AM to 3AM — making it one of Chicago's most accessible smoke shops and CBD dispensaries."}},
+        {"@type":"Question","name":"Does Dispo carry Delta 8 and kratom?","acceptedAnswer":{"@type":"Answer","text":"Yes. Dispo carries a curated selection of Delta 8 products, kratom, CBD, and herbal products at our Chicago, IL location. Call 872-222-1326 for current inventory."}},
+        {"@type":"Question","name":"Where is Dispo located in Chicago?","acceptedAnswer":{"@type":"Answer","text":"Dispo is located at 4140 N Milwaukee Ave, Chicago, IL 60641. We are open daily 9AM–3AM and accept cash and all major credit cards."}}
+      ]
+    }
+  ]
+}
+</script>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{font-family:'DM Sans',sans-serif;font-size:16px;color:#1e2a1a;background:#f7f9f4;}
+a{text-decoration:none;color:inherit;}
+
+:root{
+  --sage:#5a7a52;
+  --sage2:#7a9e70;
+  --sage3:#a8c89e;
+  --sage-light:#eef5ea;
+  --sage-pale:#f7f9f4;
+  --gold:#b8892a;
+  --gold2:#d4a843;
+  --gold3:#e8c571;
+  --warm-white:#fafbf7;
+  --ivory:#f0f5eb;
+  --linen:#e4edd8;
+  --charcoal:#1e2a1a;
+  --espresso:#2e3e28;
+  --muted:#5a6e52;
+  --border:#c8dbb8;
+  --white:#ffffff;
+  --shadow:0 6px 40px rgba(90,122,82,0.10);
+  --radius:4px;
+  --radius2:12px;
+}
+
+/* HEADER */
+header{position:sticky;top:0;z-index:1000;background:var(--warm-white);border-bottom:1px solid var(--border);box-shadow:0 2px 16px rgba(90,122,82,0.09);}
+.header-inner{max-width:1320px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:0 40px;height:76px;gap:16px;}
+.logo-wrap{display:flex;align-items:center;gap:14px;}
+.logo-wrap img{height:46px;width:auto;object-fit:contain;}
+.logo-text{font-family:'Cormorant Garamond',serif;color:var(--espresso);}
+.logo-text strong{display:block;font-size:20px;font-weight:600;letter-spacing:.5px;}
+.logo-text small{display:block;font-size:10px;font-weight:400;color:var(--sage2);letter-spacing:3px;text-transform:uppercase;margin-top:1px;font-family:'DM Sans',sans-serif;}
+nav{display:flex;align-items:center;gap:4px;}
+nav a{color:var(--muted);font-size:13.5px;font-weight:400;padding:8px 16px;border-radius:var(--radius);transition:color .2s,background .2s;letter-spacing:.2px;}
+nav a:hover,nav a.active{color:var(--espresso);background:var(--sage-light);}
+.hdr-right{display:flex;align-items:center;gap:14px;}
+.hdr-phone{color:var(--sage);font-size:13.5px;font-weight:500;display:flex;align-items:center;gap:7px;padding:8px 18px;border:1.5px solid var(--border);border-radius:30px;transition:border-color .2s,background .2s;}
+.hdr-phone:hover{border-color:var(--sage2);background:var(--sage-light);}
+.btn-book{background:linear-gradient(135deg,var(--sage),var(--sage2));color:#fff;font-size:13.5px;font-weight:600;padding:10px 24px;border-radius:30px;border:none;cursor:pointer;letter-spacing:.3px;transition:transform .2s,box-shadow .2s;box-shadow:0 3px 16px rgba(90,122,82,0.30);}
+.btn-book:hover{transform:translateY(-1px);box-shadow:0 6px 24px rgba(90,122,82,0.45);}
+.hamburger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:6px;}
+.hamburger span{width:24px;height:2px;background:var(--sage);display:block;border-radius:2px;transition:all .3s;}
+.hamburger.open span:nth-child(1){transform:translateY(7px) rotate(45deg);}
+.hamburger.open span:nth-child(2){opacity:0;}
+.hamburger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+.mobile-nav{display:none;background:var(--warm-white);flex-direction:column;padding:12px 28px 24px;border-top:1px solid var(--border);}
+.mobile-nav a{color:var(--muted);font-size:16px;padding:12px 0;border-bottom:1px solid var(--border);display:block;}
+.mobile-nav.open{display:flex;}
+
+.page{display:none;}.page.active{display:block;}
+
+/* TICKER */
+.ticker{background:var(--sage);padding:10px 0;overflow:hidden;}
+.ticker-inner{display:flex;gap:0;animation:ticker 30s linear infinite;white-space:nowrap;}
+.ticker span{padding:0 48px;color:#fff;font-size:12px;font-weight:500;letter-spacing:1.5px;text-transform:uppercase;}
+.ticker span::after{content:'✦';margin-left:48px;opacity:.5;}
+@keyframes ticker{0%{transform:translateX(0);}100%{transform:translateX(-50%);}}
+
+/* HERO */
+.hero{background:var(--ivory);min-height:90vh;display:grid;grid-template-columns:1fr 1fr;position:relative;overflow:hidden;}
+.hero-left{padding:100px 64px 80px;display:flex;flex-direction:column;justify-content:center;position:relative;z-index:2;}
+.hero-label{display:inline-flex;align-items:center;gap:10px;margin-bottom:32px;}
+.hero-label-line{width:36px;height:1px;background:var(--sage);}
+.hero-label-text{color:var(--sage);font-size:11px;font-weight:500;letter-spacing:3.5px;text-transform:uppercase;}
+.hero h1{font-family:'Cormorant Garamond',serif;color:var(--espresso);font-size:clamp(3rem,5.5vw,5.2rem);font-weight:300;line-height:1.08;margin-bottom:28px;}
+.hero h1 em{font-style:italic;color:var(--sage2);}
+.hero h1 strong{font-weight:600;display:block;}
+.hero-desc{color:var(--muted);font-size:16px;line-height:1.88;max-width:420px;margin-bottom:48px;font-weight:300;}
+.hero-actions{display:flex;gap:16px;flex-wrap:wrap;align-items:center;}
+.btn-primary{background:linear-gradient(135deg,var(--sage),var(--sage2));color:#fff;font-size:15px;font-weight:600;padding:15px 38px;border-radius:30px;border:none;cursor:pointer;letter-spacing:.3px;transition:transform .25s,box-shadow .25s;display:inline-block;box-shadow:0 4px 24px rgba(90,122,82,0.40);}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 8px 36px rgba(90,122,82,0.60);}
+.btn-ghost{background:transparent;color:var(--espresso);font-size:15px;font-weight:400;padding:14px 32px;border-radius:30px;border:1.5px solid var(--border);cursor:pointer;transition:border-color .2s,background .2s;display:inline-block;}
+.btn-ghost:hover{border-color:var(--sage2);background:var(--sage-light);}
+.hero-stats{display:flex;gap:40px;margin-top:64px;padding-top:48px;border-top:1px solid var(--border);flex-wrap:wrap;}
+.hstat{text-align:left;}
+.hstat-num{font-family:'Cormorant Garamond',serif;font-size:2.6rem;font-weight:600;color:var(--sage);line-height:1;}
+.hstat-lbl{color:var(--muted);font-size:11px;letter-spacing:1.5px;text-transform:uppercase;margin-top:6px;font-weight:400;}
+.hero-right{position:relative;overflow:hidden;}
+.hero-right::before{content:'';position:absolute;inset:0;background:linear-gradient(to right,var(--ivory) 0%,transparent 25%);z-index:1;}
+.hero-img{width:100%;height:100%;object-fit:cover;}
+.hero-badge-float{position:absolute;bottom:48px;right:40px;z-index:3;background:rgba(90,122,82,0.92);backdrop-filter:blur(8px);color:#fff;padding:20px 28px;border-radius:var(--radius2);text-align:center;}
+.hero-badge-float strong{display:block;font-family:'Cormorant Garamond',serif;font-size:2rem;font-weight:600;}
+.hero-badge-float span{font-size:11px;letter-spacing:2px;text-transform:uppercase;opacity:.9;}
+
+/* MARQUEE */
+.service-marquee{background:var(--linen);padding:18px 0;border-top:1px solid var(--border);border-bottom:1px solid var(--border);}
+.marquee-inner{display:flex;gap:0;animation:ticker 38s linear infinite;white-space:nowrap;}
+.marquee-item{padding:0 36px;color:var(--espresso);font-size:13px;letter-spacing:2px;text-transform:uppercase;font-weight:500;}
+.marquee-item::after{content:'◆';margin-left:36px;color:var(--sage2);font-size:8px;vertical-align:middle;}
+
+/* SECTIONS */
+section{padding:96px 24px;}
+.container{max-width:1240px;margin:0 auto;}
+.sec-eyebrow{display:flex;align-items:center;gap:14px;margin-bottom:16px;}
+.eyebrow-line{width:32px;height:1px;background:var(--sage);}
+.eyebrow-text{color:var(--sage);font-size:10.5px;font-weight:600;letter-spacing:3.5px;text-transform:uppercase;}
+.sec-title{font-family:'Cormorant Garamond',serif;font-size:clamp(2.2rem,4vw,3.6rem);font-weight:300;color:var(--espresso);line-height:1.14;margin-bottom:20px;}
+.sec-title em{font-style:italic;color:var(--sage2);}
+.sec-sub{color:var(--muted);font-size:16px;line-height:1.86;max-width:560px;font-weight:300;margin-bottom:52px;}
+.centered{text-align:center;}
+.centered .sec-sub,.centered .sec-eyebrow{justify-content:center;}
+.bg-ivory{background:var(--ivory);}
+.bg-linen{background:var(--linen);}
+.bg-sage-light{background:var(--sage-light);}
+.bg-cream{background:var(--warm-white);}
+
+/* FEATURES */
+.features-split{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center;}
+.features-img-col{position:relative;}
+.features-img-col img{width:100%;border-radius:var(--radius2);display:block;box-shadow:0 20px 60px rgba(90,122,82,0.15);}
+.feat-accent{position:absolute;top:-24px;left:-24px;width:180px;height:180px;border:2px solid var(--sage3);border-radius:var(--radius2);opacity:.40;pointer-events:none;}
+.feat-badge{position:absolute;bottom:-28px;right:-28px;background:var(--sage);color:#fff;border-radius:var(--radius2);padding:24px 30px;text-align:center;box-shadow:0 8px 32px rgba(90,122,82,0.40);}
+.feat-badge strong{display:block;font-family:'Cormorant Garamond',serif;font-size:2.4rem;font-weight:600;line-height:1;}
+.feat-badge small{font-size:11px;letter-spacing:1.5px;text-transform:uppercase;opacity:.9;}
+.features-list{display:flex;flex-direction:column;gap:22px;margin:32px 0;}
+.feat-item{display:flex;gap:18px;align-items:flex-start;}
+.feat-icon{width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,var(--sage),var(--sage2));flex-shrink:0;display:flex;align-items:center;justify-content:center;}
+.feat-body h4{font-family:'Cormorant Garamond',serif;font-size:20px;font-weight:600;color:var(--espresso);margin-bottom:5px;}
+.feat-body p{color:var(--muted);font-size:14px;line-height:1.70;font-weight:300;}
+
+/* SERVICE GRID */
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px;background:var(--border);}
+.svc-tile{background:var(--warm-white);padding:38px 32px;position:relative;transition:background .25s;}
+.svc-tile:hover{background:var(--ivory);}
+.svc-num{font-family:'Cormorant Garamond',serif;font-size:3.5rem;font-weight:300;color:var(--linen);position:absolute;top:24px;right:28px;line-height:1;}
+.svc-tile h3{font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:600;color:var(--espresso);margin:36px 0 12px;}
+.svc-tile p{color:var(--muted);font-size:14px;line-height:1.72;font-weight:300;margin-bottom:22px;}
+.svc-link{color:var(--sage);font-size:13px;font-weight:600;letter-spacing:.5px;display:flex;align-items:center;gap:6px;cursor:pointer;}
+.svc-link::after{content:'→';transition:transform .2s;}
+.svc-tile:hover .svc-link::after{transform:translateX(4px);}
+.svc-tile.featured{background:var(--sage);}
+.svc-tile.featured h3{color:#fff;}
+.svc-tile.featured p{color:rgba(255,255,255,0.72);}
+.svc-tile.featured .svc-num{color:rgba(255,255,255,0.12);}
+.svc-tile.featured .svc-link{color:var(--gold3);}
+.svc-tile.featured:hover{background:var(--sage2);}
+
+/* ABOUT EDITORIAL */
+.about-editorial{display:grid;grid-template-columns:5fr 7fr;gap:0;min-height:600px;}
+.about-img-side{position:relative;overflow:hidden;}
+.about-img-side img{width:100%;height:100%;object-fit:cover;display:block;}
+.about-img-side::after{content:'';position:absolute;inset:0;background:linear-gradient(to right,transparent 60%,var(--ivory) 100%);}
+.about-text-side{background:var(--ivory);padding:80px 60px;display:flex;flex-direction:column;justify-content:center;}
+.about-text-side p{color:var(--muted);font-size:16px;line-height:1.88;margin-bottom:18px;font-weight:300;}
+.about-checks{list-style:none;margin:28px 0 36px;}
+.about-checks li{display:flex;align-items:center;gap:12px;color:var(--espresso);font-size:15px;padding:10px 0;border-bottom:1px solid var(--border);font-weight:400;}
+.about-checks li:last-child{border-bottom:none;}
+.check-dot{width:8px;height:8px;border-radius:50%;background:var(--sage);flex-shrink:0;}
+
+/* TESTIMONIALS */
+.testi-layout{display:grid;grid-template-columns:1fr 2fr;gap:56px;align-items:start;}
+.testi-left{position:sticky;top:100px;}
+.testi-left .big-quote{font-family:'Cormorant Garamond',serif;font-size:9rem;color:var(--sage3);opacity:.45;line-height:.7;margin-bottom:-20px;}
+.testi-right{display:flex;flex-direction:column;gap:24px;}
+.testi-card{background:var(--white);border-radius:var(--radius2);padding:34px;box-shadow:var(--shadow);border:1px solid var(--border);position:relative;}
+.stars{color:var(--gold2);font-size:14px;letter-spacing:3px;margin-bottom:16px;}
+.testi-card p{color:var(--espresso);font-size:16px;line-height:1.78;font-family:'Cormorant Garamond',serif;font-style:italic;margin-bottom:22px;font-weight:400;}
+.testi-author{display:flex;align-items:center;gap:14px;}
+.testi-avatar{width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,var(--sage),var(--sage2));display:flex;align-items:center;justify-content:center;color:#fff;font-weight:700;font-size:16px;font-family:'Cormorant Garamond',serif;}
+.testi-name{font-weight:600;font-size:14px;color:var(--espresso);}
+.testi-loc{font-size:12px;color:var(--muted);}
+.testi-tag{position:absolute;top:28px;right:28px;background:var(--sage-light);color:var(--sage);font-size:10px;font-weight:600;letter-spacing:2px;text-transform:uppercase;padding:5px 12px;border-radius:20px;}
+
+/* WHY GRID */
+.why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;}
+.why-card{border:1px solid var(--border);border-radius:var(--radius2);padding:34px 26px;background:var(--white);transition:transform .2s,box-shadow .2s,border-color .2s;}
+.why-card:hover{transform:translateY(-6px);box-shadow:0 16px 52px rgba(90,122,82,0.12);border-color:var(--sage3);}
+.why-icon{width:52px;height:52px;border-radius:14px;background:var(--sage-light);border:1px solid var(--border);display:flex;align-items:center;justify-content:center;margin-bottom:20px;font-size:22px;}
+.why-card h3{font-family:'Cormorant Garamond',serif;font-size:20px;font-weight:600;color:var(--espresso);margin-bottom:10px;}
+.why-card p{color:var(--muted);font-size:14px;line-height:1.70;font-weight:300;}
+
+/* FAQ */
+.faq-cols{display:grid;grid-template-columns:1fr 2fr;gap:72px;align-items:start;}
+.faq-sidebar{position:sticky;top:100px;}
+.faq-sidebar .big-text{font-family:'Cormorant Garamond',serif;font-size:5rem;font-weight:300;color:var(--espresso);line-height:1.1;margin-bottom:16px;}
+.faq-sidebar p{color:var(--muted);font-size:15px;line-height:1.80;font-weight:300;margin-bottom:28px;}
+.faq-list{display:flex;flex-direction:column;gap:0;}
+.faq-item{border-bottom:1px solid var(--border);}
+.faq-q{padding:22px 0;font-weight:500;font-size:16px;color:var(--espresso);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;user-select:none;}
+.faq-q svg{flex-shrink:0;transition:transform .3s;color:var(--sage);}
+.faq-q.open svg{transform:rotate(180deg);}
+.faq-q.open{color:var(--sage);}
+.faq-a{display:none;padding:0 0 22px;color:var(--muted);font-size:15px;line-height:1.78;font-weight:300;}
+.faq-a.open{display:block;}
+
+/* CONTACT */
+.contact-section{background:var(--sage-light);}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start;}
+.contact-form-wrap{background:var(--white);border:1px solid var(--border);border-radius:var(--radius2);padding:44px;box-shadow:var(--shadow);}
+.contact-form-wrap h3{font-family:'Cormorant Garamond',serif;color:var(--espresso);font-size:2rem;font-weight:600;margin-bottom:8px;}
+.contact-form-wrap > p{color:var(--muted);font-size:14px;margin-bottom:32px;font-weight:300;}
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+.form-group{margin-bottom:18px;}
+.form-group label{display:block;font-size:10.5px;font-weight:600;color:var(--sage);margin-bottom:8px;letter-spacing:2px;text-transform:uppercase;}
+.form-group input,.form-group select,.form-group textarea{width:100%;padding:13px 16px;border:1.5px solid var(--border);border-radius:var(--radius);font-family:'DM Sans',sans-serif;font-size:15px;color:var(--espresso);background:var(--sage-pale);transition:border-color .2s,background .2s;outline:none;}
+.form-group input:focus,.form-group select:focus,.form-group textarea:focus{border-color:var(--sage2);background:#fff;box-shadow:0 0 0 3px rgba(90,122,82,0.08);}
+.form-group textarea{resize:vertical;min-height:110px;}
+.form-submit{width:100%;padding:16px;background:linear-gradient(135deg,var(--sage),var(--sage2));color:#fff;font-size:16px;font-weight:600;border:none;border-radius:30px;cursor:pointer;letter-spacing:.3px;transition:transform .2s,box-shadow .2s;font-family:'DM Sans',sans-serif;box-shadow:0 4px 20px rgba(90,122,82,0.35);}
+.form-submit:hover{transform:translateY(-2px);box-shadow:0 8px 32px rgba(90,122,82,0.55);}
+.success-msg{display:none;background:var(--sage-light);color:var(--sage);border-radius:var(--radius);padding:14px 18px;font-weight:600;margin-top:14px;text-align:center;font-size:14px;border:1px solid var(--sage3);}
+.contact-details{display:flex;flex-direction:column;gap:0;}
+.contact-details-header{margin-bottom:36px;}
+.contact-details-header h3{font-family:'Cormorant Garamond',serif;color:var(--espresso);font-size:2rem;font-weight:300;font-style:italic;margin-bottom:10px;}
+.contact-details-header p{color:var(--muted);font-size:14px;line-height:1.80;font-weight:300;}
+.detail-item{padding:22px 0;border-bottom:1px solid var(--border);display:flex;gap:18px;align-items:flex-start;}
+.detail-icon{width:42px;height:42px;border-radius:10px;background:var(--sage-light);border:1px solid var(--border);display:flex;align-items:center;justify-content:center;flex-shrink:0;}
+.detail-item h4{font-size:10px;color:var(--muted);font-weight:600;letter-spacing:2px;text-transform:uppercase;margin-bottom:5px;}
+.detail-item a,.detail-item span{font-size:15px;font-weight:500;color:var(--espresso);}
+.detail-item a:hover{color:var(--sage2);}
+.map-embed{border-radius:var(--radius2);overflow:hidden;margin-top:28px;border:1px solid var(--border);}
+.map-embed iframe{width:100%;display:block;}
+.gmaps-btn{display:flex;align-items:center;justify-content:center;gap:10px;background:var(--sage);color:#fff;padding:14px 24px;border-radius:var(--radius2);font-weight:500;font-size:14px;margin-top:16px;transition:background .2s;width:100%;}
+.gmaps-btn:hover{background:var(--sage2);}
+
+/* CTA STRIP */
+.cta-strip{background:linear-gradient(135deg,var(--sage),var(--sage2));padding:80px 24px;text-align:center;position:relative;overflow:hidden;}
+.cta-strip::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 50% 100%,rgba(255,255,255,0.08) 0%,transparent 60%);}
+.cta-strip *{position:relative;}
+.cta-strip h2{font-family:'Cormorant Garamond',serif;color:#fff;font-size:clamp(2rem,4vw,3.4rem);font-weight:300;margin-bottom:14px;line-height:1.14;}
+.cta-strip h2 em{font-style:italic;font-weight:600;}
+.cta-strip p{color:rgba(255,255,255,0.82);font-size:16px;max-width:540px;margin:0 auto 40px;line-height:1.80;font-weight:300;}
+.cta-btns{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;}
+.btn-white{background:#fff;color:var(--sage);font-size:15px;font-weight:700;padding:15px 38px;border-radius:30px;border:none;cursor:pointer;transition:transform .2s,box-shadow .2s;display:inline-block;box-shadow:0 4px 24px rgba(0,0,0,0.12);}
+.btn-white:hover{transform:translateY(-2px);box-shadow:0 8px 36px rgba(0,0,0,0.18);}
+.btn-outline-white{background:transparent;color:#fff;font-size:15px;font-weight:400;padding:14px 32px;border-radius:30px;border:2px solid rgba(255,255,255,0.50);cursor:pointer;transition:background .2s,border-color .2s;display:inline-block;}
+.btn-outline-white:hover{background:rgba(255,255,255,0.15);border-color:#fff;}
+
+/* FLOAT */
+.float-cta{position:fixed;bottom:28px;right:28px;z-index:999;display:flex;flex-direction:column;gap:10px;align-items:flex-end;}
+.float-btn{background:linear-gradient(135deg,var(--sage),var(--sage2));color:#fff;border-radius:50px;padding:13px 22px;display:flex;align-items:center;gap:9px;box-shadow:0 4px 28px rgba(90,122,82,0.55);font-weight:600;font-size:14px;white-space:nowrap;transition:transform .2s;animation:gpulse 3s infinite;}
+.float-btn:hover{transform:scale(1.04);}
+@keyframes gpulse{0%,100%{box-shadow:0 4px 28px rgba(90,122,82,0.55);}50%{box-shadow:0 4px 48px rgba(90,122,82,0.85);}}
+
+/* FOOTER */
+footer{background:var(--espresso);color:#6a8060;padding:72px 24px 32px;}
+.footer-grid{max-width:1240px;margin:0 auto;display:grid;grid-template-columns:2.5fr 1fr 1fr 1.5fr;gap:52px;}
+.footer-brand img{height:48px;margin-bottom:18px;}
+.footer-brand h4{font-family:'Cormorant Garamond',serif;color:#fff;font-size:20px;font-weight:600;margin-bottom:12px;}
+.footer-brand p{font-size:13.5px;line-height:1.78;max-width:280px;color:#5a7052;font-weight:300;}
+.footer-col h5{color:rgba(255,255,255,0.65);font-size:10px;font-weight:600;letter-spacing:2.5px;text-transform:uppercase;margin-bottom:18px;}
+.footer-col ul{list-style:none;}
+.footer-col ul li{margin-bottom:10px;}
+.footer-col ul li a{font-size:13.5px;color:#5a7052;font-weight:300;transition:color .2s;}
+.footer-col ul li a:hover{color:var(--sage3);}
+.footer-col p{font-size:13.5px;color:#5a7052;line-height:1.80;font-weight:300;}
+.footer-col a{color:#5a7052;transition:color .2s;}
+.footer-col a:hover{color:var(--sage3);}
+.footer-divider{border:none;border-top:1px solid rgba(255,255,255,0.08);margin:52px auto 24px;max-width:1240px;}
+.footer-bottom{display:flex;justify-content:space-between;align-items:center;max-width:1240px;margin:0 auto;font-size:12.5px;color:#3a5030;flex-wrap:wrap;gap:12px;}
+
+@media(max-width:1024px){.svc-grid{grid-template-columns:repeat(2,1fr);}.footer-grid{grid-template-columns:1fr 1fr;}.why-grid{grid-template-columns:repeat(2,1fr);}}
+@media(max-width:900px){.hero{grid-template-columns:1fr;min-height:auto;}.hero-right{height:400px;}.hero-left{padding:80px 28px 60px;}.about-editorial{grid-template-columns:1fr;}.about-img-side{height:360px;}.about-text-side{padding:48px 28px;}.features-split{grid-template-columns:1fr;gap:48px;}.contact-grid{grid-template-columns:1fr;}.testi-layout{grid-template-columns:1fr;}.faq-cols{grid-template-columns:1fr;}.form-row{grid-template-columns:1fr;}.footer-grid{grid-template-columns:1fr 1fr;}}
+@media(max-width:700px){nav{display:none;}.hamburger{display:flex;}.btn-book{display:none;}.hero-stats{gap:20px;}.svc-grid{grid-template-columns:1fr;}.why-grid{grid-template-columns:1fr;}.float-btn .call-text{display:none;}.float-btn{padding:14px;border-radius:50%;}.header-inner{padding:0 20px;}.footer-grid{grid-template-columns:1fr;}}
+</style>
+</head>
+<body>
+
+<!-- TICKER -->
+<div class="ticker">
+  <div class="ticker-inner">
+    <span>CBD Products</span><span>Delta 8</span><span>Kratom</span><span>Glass Pipes</span><span>Bongs & Dab Rigs</span><span>Vape Shop</span><span>Hookah Supplies</span><span>Rolling Papers</span><span>Disposable Vapes</span><span>Smoke Accessories</span><span>CBD Products</span><span>Delta 8</span><span>Kratom</span><span>Glass Pipes</span><span>Bongs & Dab Rigs</span><span>Vape Shop</span><span>Hookah Supplies</span><span>Rolling Papers</span><span>Disposable Vapes</span><span>Smoke Accessories</span>
+  </div>
+</div>
+
+<header>
+  <div class="header-inner">
+    <div class="logo-wrap">
+      <img src="https://s.floomby.com/uploads/s/050526/l7a0qUN3.jpg?download=1&name=Screenshot-05-05-2026%2006:10:24.jpg" alt="Dispo Logo" onerror="this.style.display='none'"/>
+      <div class="logo-text"><strong>Dispo</strong><small>Boutique · Chicago, IL</small></div>
+    </div>
+    <nav>
+      <a href="#" class="nav-link active" onclick="showPage('page-home',this);return false;">Home</a>
+      <a href="#" class="nav-link" onclick="showPage('page-about',this);return false;">About</a>
+      <a href="#" class="nav-link" onclick="showPage('page-services',this);return false;">Products</a>
+      <a href="#" class="nav-link" onclick="showPage('page-contact',this);return false;">Contact</a>
+    </nav>
+    <div class="hdr-right">
+      <a href="tel:8722221326" class="hdr-phone">
+        <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.8 19.79 19.79 0 01.01 2.18 2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+        872-222-1326
+      </a>
+      <button class="btn-book" onclick="showPage('page-contact',null)">Visit Us</button>
+    </div>
+    <div class="hamburger" id="hamburger" onclick="toggleMenu()"><span></span><span></span><span></span></div>
+  </div>
+  <div class="mobile-nav" id="mobileNav">
+    <a href="#" onclick="showPage('page-home',null);toggleMenu();return false;">Home</a>
+    <a href="#" onclick="showPage('page-about',null);toggleMenu();return false;">About</a>
+    <a href="#" onclick="showPage('page-services',null);toggleMenu();return false;">Products</a>
+    <a href="#" onclick="showPage('page-contact',null);toggleMenu();return false;">Contact</a>
+  </div>
+</header>
+
+<!-- ==================== HOME ==================== -->
+<div id="page-home" class="page active">
+
+  <section class="hero" style="padding:0;">
+    <div class="hero-left">
+      <div class="hero-label">
+        <div class="hero-label-line"></div>
+        <div class="hero-label-text">4140 N Milwaukee Ave · Chicago · Open Until 3AM</div>
+      </div>
+      <h1>Chicago's <em>Finest</em><br/><strong>Smoke &amp; CBD Boutique.</strong></h1>
+      <p class="hero-desc">Dispo is your neighborhood go-to for premium CBD, Delta 8, kratom, glass, vapes, and everything in between — curated with care and stocked for every lifestyle. Open daily until 3AM.</p>
+      <div class="hero-actions">
+        <button class="btn-primary" onclick="showPage('page-contact',null)">Find Us on the Map</button>
+        <a href="tel:8722221326" class="btn-ghost">Call 872-222-1326</a>
+      </div>
+      <div class="hero-stats">
+        <div class="hstat"><div class="hstat-num">9AM</div><div class="hstat-lbl">Opens Daily</div></div>
+        <div class="hstat"><div class="hstat-num">3AM</div><div class="hstat-lbl">Closes Daily</div></div>
+        <div class="hstat"><div class="hstat-num">5★</div><div class="hstat-lbl">Google Rated</div></div>
+      </div>
+    </div>
+    <div class="hero-right">
+      <img class="hero-img" src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=900&q=85" alt="Dispo Smoke Shop Chicago Interior" onerror="this.style.background='linear-gradient(135deg,#a8c89e,#5a7a52)';this.removeAttribute('src');"/>
+      <div class="hero-badge-float"><strong>Chicago</strong><span>Best Smoke Shop</span></div>
+    </div>
+  </section>
+
+  <div class="service-marquee">
+    <div class="marquee-inner">
+      <span class="marquee-item">CBD Dispensary</span><span class="marquee-item">Delta 8</span><span class="marquee-item">Kratom</span><span class="marquee-item">Glass Pipes</span><span class="marquee-item">Bongs</span><span class="marquee-item">Dab Rigs</span><span class="marquee-item">Disposable Vapes</span><span class="marquee-item">Hookah Supplies</span><span class="marquee-item">Rolling Papers</span><span class="marquee-item">Vape Juice</span><span class="marquee-item">CBD Dispensary</span><span class="marquee-item">Delta 8</span><span class="marquee-item">Kratom</span><span class="marquee-item">Glass Pipes</span><span class="marquee-item">Bongs</span><span class="marquee-item">Dab Rigs</span><span class="marquee-item">Disposable Vapes</span><span class="marquee-item">Hookah Supplies</span><span class="marquee-item">Rolling Papers</span><span class="marquee-item">Vape Juice</span>
+    </div>
+  </div>
+
+  <!-- FEATURES -->
+  <section class="bg-ivory">
+    <div class="container">
+      <div class="features-split">
+        <div class="features-img-col">
+          <div class="feat-accent"></div>
+          <img src="https://s.floomby.com/uploads/s/050526/l7a0qUN3.jpg?download=1&name=Screenshot-05-05-2026%2006:10:24.jpg" alt="Dispo CBD Products Chicago" loading="lazy" onerror="this.style.background='linear-gradient(135deg,#a8c89e,#5a7a52)';this.style.minHeight='520px';this.style.borderRadius='12px';this.removeAttribute('src');"/>
+          <div class="feat-badge"><strong>30+</strong><small>Product Categories</small></div>
+        </div>
+        <div>
+          <div class="sec-eyebrow"><div class="eyebrow-line"></div><div class="eyebrow-text">Why Dispo</div></div>
+          <h2 class="sec-title">Curated Selection,<br/><em>Expert Knowledge</em></h2>
+          <p class="sec-sub" style="margin-bottom:12px;">At Dispo, we believe the best smoke shop experience combines a well-stocked, quality-focused inventory with knowledgeable staff who actually help you find exactly what you need. No filler, no nonsense — just the good stuff.</p>
+          <div class="features-list">
+            <div class="feat-item">
+              <div class="feat-icon"><svg width="20" height="20" fill="none" stroke="#fff" stroke-width="2.5" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
+              <div class="feat-body"><h4>Premium CBD & Delta 8</h4><p>Dispo carries a carefully selected range of CBD and Delta 8 products — from tinctures and edibles to vape cartridges and topicals — all sourced from reputable, tested brands you can trust.</p></div>
+            </div>
+            <div class="feat-item">
+              <div class="feat-icon"><svg width="20" height="20" fill="none" stroke="#fff" stroke-width="2.5" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+              <div class="feat-body"><h4>Open Daily Until 3AM</h4><p>We know Chicago runs late. That's why Dispo is open every single day from 9AM all the way to 3AM — so whenever you need us, we're here on Milwaukee Avenue.</p></div>
+            </div>
+            <div class="feat-item">
+              <div class="feat-icon"><svg width="20" height="20" fill="none" stroke="#fff" stroke-width="2.5" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+              <div class="feat-body"><h4>Neighborhood Rooted in Chicago</h4><p>Located at 4140 N Milwaukee Ave in Chicago's vibrant Jefferson Park neighborhood — we're a local boutique that serves the community with pride and a genuine passion for what we do.</p></div>
+            </div>
+          </div>
+          <button class="btn-primary" onclick="showPage('page-contact',null)">Get Directions</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS GRID -->
+  <section style="padding:96px 0;">
+    <div style="max-width:1240px;margin:0 auto 44px;padding:0 24px;">
+      <div class="sec-eyebrow"><div class="eyebrow-line"></div><div class="eyebrow-text">What We Carry</div></div>
+      <h2 class="sec-title" style="max-width:600px;">Everything You're<br/><em>Looking For</em></h2>
+    </div>
+    <div class="svc-grid">
+      <div class="svc-tile">
+        <div class="svc-num">01</div>
+        <h3>CBD Products</h3>
+        <p>Tinctures, gummies, capsules, topicals, and CBD vape products — all sourced from trusted, lab-tested brands. Ask our staff to help you find the right CBD solution for your needs.</p>
+        <div class="svc-link" onclick="showPage('page-services',null)">Explore Products</div>
+      </div>
+      <div class="svc-tile featured">
+        <div class="svc-num">02</div>
+        <h3>Delta 8 & Hemp</h3>
+        <p>Explore our Delta 8 flower, cartridges, edibles, and concentrates — carefully curated for potency, purity, and consistency. Chicago's best Delta 8 selection, right here at Dispo.</p>
+        <div class="svc-link" onclick="showPage('page-services',null)">Explore Products</div>
+      </div>
+      <div class="svc-tile">
+        <div class="svc-num">03</div>
+        <h3>Glass & Accessories</h3>
+        <p>Hand-blown glass pipes, bongs, dab rigs, bubblers, and accessories — from everyday essentials to collector pieces. Quality glassware for every preference and budget.</p>
+        <div class="svc-link" onclick="showPage('page-services',null)">Explore Products</div>
+      </div>
+      <div class="svc-tile">
+        <div class="svc-num">04</div>
+        <h3>Kratom</h3>
+        <p>Premium kratom powders, capsules, and extracts from trusted growers. Our knowledgeable staff can walk you through strains and effects to help you make the right choice for your lifestyle.</p>
+        <div class="svc-link" onclick="showPage('page-services',null)">Explore Products</div>
+      </div>
+      <div class="svc-tile">
+        <div class="svc-num">05</div>
+        <h3>Vapes & Disposables</h3>
+        <p>Disposable vapes, rechargeable devices, and a wide range of vape juice and cartridges in dozens of flavors and nicotine levels. Top brands, competitive prices, expert advice.</p>
+        <div class="svc-link" onclick="showPage('page-services',null)">Explore Products</div>
+      </div>
+      <div class="svc-tile">
+        <div class="svc-num">06</div>
+        <h3>Hookah & Smoking</h3>
+        <p>Hookahs, tobacco blends, rolling papers, wraps, grinders, and all the accessories that complete your setup. Everything from the basics to the premium gear, all under one Chicago roof.</p>
+        <div class="svc-link" onclick="showPage('page-services',null)">Explore Products</div>
+      </div>
+    </div>
+    <div style="text-align:center;margin-top:48px;"><button class="btn-primary" onclick="showPage('page-services',null)">View All Products</button></div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="bg-ivory">
+    <div class="container">
+      <div class="testi-layout">
+        <div class="testi-left">
+          <div class="big-quote">"</div>
+          <div class="sec-eyebrow"><div class="eyebrow-line"></div><div class="eyebrow-text">Customer Stories</div></div>
+          <h2 class="sec-title" style="margin-bottom:16px;">What Chicago<br/><em>Customers Say</em></h2>
+          <p style="color:var(--muted);font-size:15px;line-height:1.80;font-weight:300;margin-bottom:28px;">Real feedback from our Chicago neighbors who make Dispo their go-to spot.</p>
+          <a href="https://www.google.com/maps?cid=14585417309956909942" target="_blank" class="btn-primary" style="font-size:14px;padding:12px 28px;">Read All Reviews</a>
+        </div>
+        <div class="testi-right">
+          <div class="testi-card">
+            <div class="testi-tag">CBD</div>
+            <div class="stars">★★★★★</div>
+            <p>Hands down the best CBD shop I've found in all of Chicago. The staff is knowledgeable, patient, and genuinely helpful — they didn't just sell me something, they helped me understand what I actually needed. The quality of the products speaks for itself. I won't go anywhere else.</p>
+            <div class="testi-author"><div class="testi-avatar">M</div><div><div class="testi-name">Marcus T.</div><div class="testi-loc">Jefferson Park, Chicago</div></div></div>
+          </div>
+          <div class="testi-card">
+            <div class="testi-tag">Glass</div>
+            <div class="stars">★★★★★</div>
+            <p>Found an absolutely stunning handblown glass piece at Dispo that I couldn't find anywhere else in the city. The selection is incredible and the prices are fair for the quality. Open until 3AM is a huge bonus when you need something after work. This is the boutique Chicago deserves.</p>
+            <div class="testi-author"><div class="testi-avatar">A</div><div><div class="testi-name">Ana R.</div><div class="testi-loc">Portage Park, Chicago</div></div></div>
+          </div>
+          <div class="testi-card">
+            <div class="testi-tag">Delta 8</div>
+            <div class="stars">★★★★★</div>
+            <p>I've tried a bunch of smoke shops and dispensaries around Chicago and Dispo is genuinely different. The vibe is boutique, the product quality is legit, and the staff actually knows their stuff. Their Delta 8 selection is the best in the city. Highly recommend to anyone in the area.</p>
+            <div class="testi-author"><div class="testi-avatar">J</div><div><div class="testi-name">James K.</div><div class="testi-loc">Logan Square, Chicago</div></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE -->
+  <section class="bg-cream">
+    <div class="container">
+      <div class="centered" style="margin-bottom:52px;">
+        <div class="sec-eyebrow" style="justify-content:center;"><div class="eyebrow-line"></div><div class="eyebrow-text">The Dispo Difference</div></div>
+        <h2 class="sec-title">Chicago's Most<br/><em>Trusted Smoke Boutique</em></h2>
+      </div>
+      <div class="why-grid">
+        <div class="why-card">
+          <div class="why-icon">🌿</div>
+          <h3>Quality-First Curation</h3>
+          <p>Every product on our shelves is selected with care. We don't carry cheap filler — just quality brands and products that our team has vetted and that our customers love and return for.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon">🕐</div>
+          <h3>Open Until 3AM Daily</h3>
+          <p>Monday through Sunday, 9AM to 3AM — Dispo is open when most shops are long closed. Chicago's lifestyle demands late hours and we deliver, every single night of the week.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon">🧠</div>
+          <h3>Knowledgeable Staff</h3>
+          <p>Our team genuinely knows the products they sell. Whether you're new to CBD or a longtime cannabis enthusiast, we can answer your questions and guide you to the right product.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon">💳</div>
+          <h3>Easy Payment</h3>
+          <p>We accept cash and all major credit cards — no hassle, no ATM required. Shopping at Dispo is as simple and convenient as the rest of our experience.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon">🏪</div>
+          <h3>Boutique Experience</h3>
+          <p>Dispo isn't your average smoke shop. We've designed every aspect of the experience — layout, lighting, product display — to feel welcoming, elevated, and uniquely Chicago.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon">📍</div>
+          <h3>Milwaukee Ave Location</h3>
+          <p>Right on 4140 N Milwaukee Ave in Jefferson Park — easily accessible from all of Chicago's Northwest Side, with plenty of street parking and CTA access nearby.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon">🌱</div>
+          <h3>CBD & Herbal Specialists</h3>
+          <p>We're more than a smoke shop — we're a destination for CBD, Delta 8, kratom, and herbal wellness products. Come in with questions and leave with exactly what your body and lifestyle need.</p>
+        </div>
+        <div class="why-card">
+          <div class="why-icon">⭐</div>
+          <h3>5-Star Google Rated</h3>
+          <p>Our Chicago customers have given Dispo top ratings for selection, service, and value. Read our reviews on Google and see why we've become a neighborhood staple in Jefferson Park.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="cta-strip">
+    <h2>Chicago's Favorite <em>Smoke & CBD Boutique</em></h2>
+    <p>Visit Dispo at 4140 N Milwaukee Ave — open daily 9AM to 3AM. Cash and all credit cards welcome.</p>
+    <div class="cta-btns">
+      <button class="btn-white" onclick="showPage('page-contact',null)">Get Directions</button>
+      <a href="tel:8722221326" class="btn-outline-white">Call 872-222-1326</a>
+    </div>
+  </div>
+</div>
+
+<!-- ==================== ABOUT ==================== -->
+<div id="page-about" class="page">
+  <section style="padding:80px 24px 60px;background:var(--sage-light);">
+    <div class="container">
+      <div class="sec-eyebrow"><div class="eyebrow-line"></div><div class="eyebrow-text">Our Story</div></div>
+      <h1 style="font-family:'Cormorant Garamond',serif;color:var(--espresso);font-size:clamp(2.4rem,5vw,4.2rem);font-weight:300;line-height:1.10;max-width:720px;margin-bottom:20px;">Chicago's <em style="font-style:italic;color:var(--sage2);">Boutique</em><br/>Smoke & CBD Shop</h1>
+      <p style="color:var(--muted);font-size:17px;max-width:640px;line-height:1.86;font-weight:300;">Dispo was born from a simple belief — Chicago deserves a smoke shop that feels as good as the products it sells. We built Dispo to be exactly that: quality-focused, neighborhood-rooted, and open when you actually need it.</p>
+    </div>
+  </section>
+
+  <div class="about-editorial">
+    <div class="about-img-side">
+      <img src="https://images.unsplash.com/photo-1504439904031-93ded9f93e4e?w=700&q=85" alt="Dispo Chicago Boutique Interior" loading="lazy" onerror="this.style.background='linear-gradient(135deg,#a8c89e,#5a7a52)';"/>
+    </div>
+    <div class="about-text-side">
+      <div class="sec-eyebrow"><div class="eyebrow-line"></div><div class="eyebrow-text">About Dispo</div></div>
+      <h2 class="sec-title">Where Quality<br/><em>Meets Community</em></h2>
+      <p>Dispo sits at 4140 N Milwaukee Ave in Chicago's Jefferson Park neighborhood — a boutique smoke shop, CBD dispensary, and vape store that has become the go-to destination for Chicago's Northwest Side. We opened with a mission to bring a higher standard to the local smoke shop experience: better products, better service, and hours that actually work for Chicago's lifestyle.</p>
+      <p>Our shelves carry a thoughtfully selected range of CBD products, Delta 8, kratom, glass pipes, bongs, dab rigs, disposable vapes, hookah supplies, rolling papers, and vape accessories — every category stocked with quality brands that our team personally believes in and knows thoroughly.</p>
+      <ul class="about-checks">
+        <li><div class="check-dot"></div>CBD, Delta 8, kratom & herbal wellness products</li>
+        <li><div class="check-dot"></div>Premium glass pipes, bongs & dab rigs</li>
+        <li><div class="check-dot"></div>Disposable vapes, vape juice & accessories</li>
+        <li><div class="check-dot"></div>Hookah, rolling papers & smoking essentials</li>
+        <li><div class="check-dot"></div>Open daily 9AM–3AM · Cash & all CC accepted</li>
+        <li><div class="check-dot"></div>4140 N Milwaukee Ave, Chicago, IL 60641</li>
+      </ul>
+      <button class="btn-primary" onclick="showPage('page-contact',null)">Get Directions</button>
+    </div>
+  </div>
+
+  <section class="bg-linen">
+    <div class="container">
+      <div class="faq-cols">
+        <div class="faq-sidebar">
+          <div class="big-text">Your<br/>Questions.</div>
+          <p>Everything you need to know before visiting Dispo at 4140 N Milwaukee Ave in Chicago.</p>
+          <a href="tel:8722221326" class="btn-primary" style="font-size:14px;padding:12px 26px;">Call 872-222-1326</a>
+        </div>
+        <div class="faq-list">
+          <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">What products does Dispo carry?<svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></div><div class="faq-a">Dispo is a full-service smoke boutique and CBD dispensary. We carry CBD tinctures, gummies, topicals and vapes; Delta 8 cartridges, edibles and flower; kratom powders and capsules; glass pipes, bongs, dab rigs and bubblers; disposable vapes and vape juice; hookah supplies; rolling papers, wraps and grinders; and a wide range of cannabis accessories and smoking essentials.</div></div>
+          <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">What are Dispo's hours?<svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></div><div class="faq-a">Dispo is open every day of the week from 9AM to 3AM. We're one of Chicago's most accessible smoke shops and CBD stores — open late because we know Chicago doesn't stop early. Find us at 4140 N Milwaukee Ave, Chicago, IL 60641.</div></div>
+          <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">Is Delta 8 legal in Illinois?<svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></div><div class="faq-a">Delta 8 THC derived from hemp is legal under federal law when containing less than 0.3% Delta 9 THC. Illinois state law follows federal hemp regulations, making compliant Delta 8 products legal to purchase at retail stores like Dispo. We carry only properly tested, compliant products. If you have legal questions, we recommend consulting a legal professional.</div></div>
+          <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">Do you carry kratom in Chicago?<svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></div><div class="faq-a">Yes. Dispo carries a curated selection of kratom products including powders, capsules, and extracts from trusted vendors. Kratom is legal in Illinois and available at our Chicago store. Our staff can help walk you through the different strains and formats to help you make the right choice for your wellness goals.</div></div>
+          <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">What payment methods do you accept?<svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></div><div class="faq-a">Dispo accepts cash and all major credit cards for your convenience. No need to find an ATM before visiting — we make every purchase easy and hassle-free.</div></div>
+          <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">Where exactly is Dispo located in Chicago?<svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><polyline points="6 9 12 15 18 9"/></svg></div><div class="faq-a">We're located at 4140 N Milwaukee Ave, Chicago, IL 60641 in the Jefferson Park neighborhood on the city's Northwest Side. Street parking is available and we're accessible via CTA Blue Line (Jefferson Park stop) and multiple bus routes. Open 9AM–3AM every day. Call 872-222-1326 if you need directions.</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="cta-strip">
+    <h2>Come See Us in<br/><em>Jefferson Park, Chicago</em></h2>
+    <p>4140 N Milwaukee Ave · Open Daily 9AM–3AM · Cash & All Credit Cards Welcome</p>
+    <div class="cta-btns">
+      <button class="btn-white" onclick="showPage('page-contact',null)">Get Directions</button>
+      <a href="tel:8722221326" class="btn-outline-white">Call 872-222-1326</a>
+    </div>
+  </div>
+</div>
+
+<!-- ==================== PRODUCTS ==================== -->
+<div id="page-services" class="page">
+  <section style="padding:80px 24px 60px;background:var(--sage-light);">
+    <div class="container">
+      <div class="sec-eyebrow"><div class="eyebrow-line"></div><div class="eyebrow-text">Product Menu</div></div>
+      <h1 style="font-family:'Cormorant Garamond',serif;color:var(--espresso);font-size:clamp(2.4rem,5vw,4rem);font-weight:300;line-height:1.10;max-width:700px;margin-bottom:20px;">Everything<br/><em style="color:var(--sage2);">You're Looking For</em></h1>
+      <p style="color:var(--muted);font-size:16px;max-width:560px;line-height:1.86;font-weight:300;">All products available in-store at 4140 N Milwaukee Ave, Chicago. Open daily 9AM–3AM. Call 872-222-1326 for current inventory.</p>
+    </div>
+  </section>
+
+  <section style="padding:96px 0;">
+    <div class="svc-grid">
+      <div class="svc-tile">
+        <div class="svc-num">01</div>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTe052cP2fHLj3MJWUblsspVExhSthrvFWNCg&s" alt="CBD Products Chicago Dispo" loading="lazy" style="width:100%;height:180px;object-fit:cover;border-radius:8px;" onerror="this.style.display='none';"/>
+        <h3>CBD Products</h3>
+        <p>Our CBD collection includes oils, tinctures, gummies, capsules, topical creams, and vape products — all from certified, lab-tested brands. Staff can guide first-timers and experienced users alike.</p>
+        <div class="svc-link" onclick="showPage('page-contact',null)">Ask Us</div>
+      </div>
+
+<div class="svc-tile">
+        <div class="svc-num">02</div>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuthfA6DEkhIv0ye7iNuuxsSxEwOxQ8J4PsQ&s" alt="CBD Products Chicago Dispo" loading="lazy" style="width:100%;height:180px;object-fit:cover;border-radius:8px;" onerror="this.style.display='none';"/>
+      <div class="svc-tile featured">
+       
+        <h3>Delta 8 & Hemp Products</h3>
+        <p>The best Delta 8 selection in Chicago — flower, vape cartridges, gummies, tinctures, and concentrates. Compliant, tested, and sourced from brands we've vetted for consistency and quality.</p>
+        <div class="svc-link" onclick="showPage('page-contact',null)">Ask Us</div>
+      </div>
+  </div>
+
+      <div class="svc-tile">
+        <div class="svc-num">03</div>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOR_sZ7T-2pSnpJXamy4XCQzDordKJUezdaA&s" alt="Glass Pipes Bongs Chicago" loading="lazy" style="width:100%;height:180px;object-fit:cover;border-radius:8px;" onerror="this.style.display='none';"/>
+        <h3>Glass Pipes & Bongs</h3>
+        <p>From simple everyday glass pipes to intricate hand-blown bongs and rigs, our glassware section caters to every preference. Quality pieces at every price point — something for everyone.</p>
+        <div class="svc-link" onclick="showPage('page-contact',null)">Ask Us</div>
+      </div>
+
+
+      <div class="svc-tile">
+        <div class="svc-num">04</div>
+        <img src="https://dankgeek.com/cdn/shop/articles/Using_DankGeek_Glass_Dab_Rig_for_Best_Flavor_Hits_Dabs.png?v=1750167180&width=1600" alt="CBD Products Chicago Dispo" loading="lazy" style="width:100%;height:180px;object-fit:cover;border-radius:8px;" onerror="this.style.display='none';"/>
+      <div class="svc-tile featured">
+        <h3>Dab Rigs & Concentrates</h3>
+        <p>Premium dab rigs, quartz bangers, carb caps, and concentrate accessories for the discerning dabber. We carry functional pieces that are built to deliver clean, flavorful dab sessions every time.</p>
+        <div class="svc-link" onclick="showPage('page-contact',null)">Ask Us</div>
+      </div>
+ </div>
+      <div class="svc-tile">
+        <div class="svc-num">05</div>
+        <img src="https://vitalrecord.tamu.edu/wp-content/uploads/2025/07/kratom-AdobeStock_523823216.jpg" alt="Kratom Chicago Dispo" loading="lazy" style="width:100%;height:180px;object-fit:cover;border-radius:8px;" onerror="this.style.display='none';"/>
+        <h3>Kratom</h3>
+        <p>Green, red, white, and gold vein kratom in powder, capsule, and extract formats. Our staff is well-versed in kratom strains and can help you navigate options based on your wellness goals.</p>
+        <div class="svc-link" onclick="showPage('page-contact',null)">Ask Us</div>
+      </div>
+
+       <div class="svc-tile">
+        <div class="svc-num">06</div>
+        <img src="https://www.edgevaping.com/cdn/shop/articles/Disposable_Vapes.jpg?v=1743494635&width=1600" alt="Kratom Chicago Dispo" loading="lazy" style="width:100%;height:180px;object-fit:cover;border-radius:8px;" onerror="this.style.display='none';"/>
+
+        <h3>Disposable Vapes</h3>
+        <p>Hundreds of disposable vape options from the most trusted brands — nicotine, CBD, Delta 8, and more. Various strengths, sizes, and flavors available for every preference and usage style.</p>
+        <div class="svc-link" onclick="showPage('page-contact',null)">Ask Us</div>
+      </div>
+
+
+      <div class="svc-tile">
+        <div class="svc-num">07</div>
+        <h3>Vape Juice & Devices</h3>
+        <p>Starter kits, pod systems, and box mods alongside an extensive selection of vape juice in dozens of nicotine levels and flavors. We stock the popular brands and help you find new favorites.</p>
+        <div class="svc-link" onclick="showPage('page-contact',null)">Ask Us</div>
+      </div>
+
+
+       <div class="svc-tile">
+        <div class="svc-num">08</div>
+        <h3>Hookah & Tobacco</h3>
+        <p>Hookahs, shisha tobacco, flavored molasses, charcoal, and all hookah accessories. We carry popular and premium shisha brands for at-home setups and enthusiasts across Chicago.</p>
+        <div class="svc-link" onclick="showPage('page-contact',null)">Ask Us</div>
+      </div>
+      <div class="svc-tile">
+        <div class="svc-num">09</div>
+        <h3>Rolling Papers & Wraps</h3>
+        <p>RAW, Elements, Zig-Zag, blunt wraps, hemp wraps, and more — a comprehensive selection of rolling papers, wraps, and cones in every size and material you'd ever need for a smooth session.</p>
+        <div class="svc-link" onclick="showPage('page-contact',null)">Ask Us</div>
+      </div>
+      <div class="svc-tile featured">
+        <div class="svc-num">10</div>
+        <h3>Grinders & Accessories</h3>
+        <p>Quality herb grinders in multiple sizes and materials, rolling trays, storage containers, odor-proof bags, and the full range of accessories that round out your setup properly.</p>
+        <div class="svc-link" onclick="showPage('page-contact',null)">Ask Us</div>
+      </div>
+      <div class="svc-tile">
+        <div class="svc-num">11</div>
+        <h3>Herbal & Wellness</h3>
+        <p>Beyond CBD and kratom, Dispo carries a selection of herbal wellness products, supplements, and botanical items — expanding our offering for customers looking for natural health alternatives.</p>
+        <div class="svc-link" onclick="showPage('page-contact',null)">Ask Us</div>
+      </div>
+      <div class="svc-tile">
+        <div class="svc-num">12</div>
+        <h3>Incense & Lifestyle</h3>
+        <p>Incense, candles, lighters, smell-proof pouches, and premium lifestyle accessories that complete the Dispo experience. Because the details matter and we're here for all of them.</p>
+        <div class="svc-link" onclick="showPage('page-contact',null)">Ask Us</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="cta-strip">
+    <h2>Stop By Dispo<br/><em>Any Time Today.</em></h2>
+    <p>4140 N Milwaukee Ave · Chicago, IL · Open 9AM–3AM Daily</p>
+    <div class="cta-btns">
+      <button class="btn-white" onclick="showPage('page-contact',null)">Get Directions</button>
+      <a href="tel:8722221326" class="btn-outline-white">Call 872-222-1326</a>
+    </div>
+  </div>
+</div>
+
+<!-- ==================== CONTACT ==================== -->
+<div id="page-contact" class="page">
+  <section style="padding:80px 24px 60px;background:var(--sage-light);">
+    <div class="container">
+      <div class="sec-eyebrow"><div class="eyebrow-line"></div><div class="eyebrow-text">Find Us</div></div>
+      <h1 style="font-family:'Cormorant Garamond',serif;color:var(--espresso);font-size:clamp(2.4rem,5vw,4rem);font-weight:300;line-height:1.10;max-width:700px;margin-bottom:18px;">Visit Dispo<br/><em style="color:var(--sage2);">in Chicago</em></h1>
+      <p style="color:var(--muted);font-size:16px;max-width:540px;line-height:1.86;font-weight:300;">We're at 4140 N Milwaukee Ave, Chicago, IL 60641 — open every day from 9AM to 3AM. Call 872-222-1326 with any questions.</p>
+    </div>
+  </section>
+
+  <section class="contact-section">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-form-wrap">
+          <h3>Send Us a Message</h3>
+          <p>Have a question about our products or inventory? Fill out the form and we'll get back to you. For immediate answers, call us directly — we're open until 3AM.</p>
+          <div class="form-row">
+            <div class="form-group"><label>First Name</label><input type="text" id="fname" placeholder="Jordan"/></div>
+            <div class="form-group"><label>Last Name</label><input type="text" id="lname" placeholder="Lee"/></div>
+          </div>
+          <div class="form-group"><label>Phone Number</label><input type="tel" id="phone" placeholder="(872) 000-0000"/></div>
+          <div class="form-group"><label>Email Address</label><input type="email" id="email" placeholder="jordan@email.com"/></div>
+          <div class="form-group"><label>What Are You Looking For?</label>
+            <select id="svc">
+              <option value="">Select a Category</option>
+              <option>CBD Products</option>
+              <option>Delta 8 / Hemp Products</option>
+              <option>Kratom</option>
+              <option>Glass Pipes & Bongs</option>
+              <option>Dab Rigs & Accessories</option>
+              <option>Disposable Vapes</option>
+              <option>Vape Juice & Devices</option>
+              <option>Hookah & Tobacco</option>
+              <option>Rolling Papers & Wraps</option>
+              <option>Grinders & Accessories</option>
+              <option>Herbal & Wellness</option>
+              <option>General Question</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="form-group"><label>Your Message</label><textarea id="msg" placeholder="Ask us about specific products, current stock, or anything else you'd like to know before your visit..."></textarea></div>
+          <button class="form-submit" onclick="submitForm()">Send Message</button>
+          <div class="success-msg" id="successMsg">✓ Message received! We'll be in touch shortly. For faster help, call 872-222-1326 — we're open until 3AM.</div>
+        </div>
+
+        <div class="contact-details">
+          <div class="contact-details-header">
+            <h3>Come See Us in<br/>Jefferson Park</h3>
+            <p>Dispo is conveniently located on Milwaukee Ave in Chicago's Jefferson Park neighborhood — easy to find, easy to park, and open until 3AM every night of the week.</p>
+          </div>
+          <div class="detail-item">
+            <div class="detail-icon"><svg width="18" height="18" fill="none" stroke="var(--sage2)" stroke-width="2.5" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.8 19.79 19.79 0 01.01 2.18 2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg></div>
+            <div><h4>Phone</h4><a href="tel:8722221326">872-222-1326</a></div>
+          </div>
+          <div class="detail-item">
+            <div class="detail-icon"><svg width="18" height="18" fill="none" stroke="var(--sage2)" stroke-width="2.5" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+            <div><h4>Address</h4><span>4140 N Milwaukee Ave<br/>Chicago, IL 60641</span></div>
+          </div>
+          <div class="detail-item">
+            <div class="detail-icon"><svg width="18" height="18" fill="none" stroke="var(--sage2)" stroke-width="2.5" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
+            <div><h4>Hours</h4><span>Monday – Sunday: 9AM – 3AM<br/>Open every day of the week</span></div>
+          </div>
+          <div class="detail-item">
+            <div class="detail-icon"><svg width="18" height="18" fill="none" stroke="var(--sage2)" stroke-width="2.5" viewBox="0 0 24 24"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg></div>
+            <div><h4>Payment</h4><span>Cash & All Major Credit Cards</span></div>
+          </div>
+          <div class="detail-item" style="border-bottom:none;">
+            <div class="detail-icon"><svg width="18" height="18" fill="none" stroke="var(--sage2)" stroke-width="2.5" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div>
+            <div><h4>Website</h4><a href="https://dispoboutique.com" target="_blank">dispoboutique.com</a></div>
+          </div>
+          <a href="https://www.google.com/maps?cid=14585417309956909942" target="_blank" class="gmaps-btn">📍 Open in Google Maps</a>
+          <div class="map-embed">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2967.0495846121125!2d-87.7508682!3d41.956269999999996!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x880fcd6b79d3cf9b%3A0xca69cfc43cd0ab76!2sDispo!5e0!3m2!1sen!2s!4v1777962200892!5m2!1sen!2s" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <img src="https://s.floomby.com/uploads/s/050526/l7a0qUN3.jpg?download=1&name=Screenshot-05-05-2026%2006:10:24.jpg" alt="Dispo" onerror="this.style.display='none'"/>
+      <h4>Dispo</h4>
+      <p>Chicago's favorite smoke boutique and CBD dispensary at 4140 N Milwaukee Ave. Premium CBD, Delta 8, kratom, glass, vapes, hookah supplies, and cannabis accessories — open daily 9AM to 3AM.</p>
+    </div>
+    <div class="footer-col">
+      <h5>Navigate</h5>
+      <ul>
+        <li><a href="#" onclick="showPage('page-home',null);return false;">Home</a></li>
+        <li><a href="#" onclick="showPage('page-about',null);return false;">About</a></li>
+        <li><a href="#" onclick="showPage('page-services',null);return false;">Products</a></li>
+        <li><a href="#" onclick="showPage('page-contact',null);return false;">Contact</a></li>
+        <li><a href="https://dispoboutique.com" target="_blank">dispoboutique.com</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Products</h5>
+      <ul>
+        <li><a href="#" onclick="showPage('page-services',null);return false;">CBD Products</a></li>
+        <li><a href="#" onclick="showPage('page-services',null);return false;">Delta 8 & Hemp</a></li>
+        <li><a href="#" onclick="showPage('page-services',null);return false;">Glass & Bongs</a></li>
+        <li><a href="#" onclick="showPage('page-services',null);return false;">Kratom</a></li>
+        <li><a href="#" onclick="showPage('page-services',null);return false;">Vapes & Disposables</a></li>
+        <li><a href="#" onclick="showPage('page-services',null);return false;">Hookah & Papers</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Contact</h5>
+      <p>📍 4140 N Milwaukee Ave<br/>Chicago, IL 60641</p><br/>
+      <p>📞 <a href="tel:8722221326">872-222-1326</a></p><br/>
+      <p>🕐 Mon–Sun: 9AM – 3AM</p><br/>
+      <p>💳 Cash & All Credit Cards</p>
+    </div>
+  </div>
+  <hr class="footer-divider"/>
+  <div class="footer-bottom">
+    <span>© 2026 Dispo. All rights reserved.</span>
+    <span>CBD Dispensary Chicago · Smoke Shop Milwaukee Ave · Delta 8 Illinois</span>
+  </div>
+</footer>
+
+<a href="tel:8722221326" class="float-cta">
+  <div class="float-btn">
+    <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 10.8 19.79 19.79 0 01.01 2.18 2 2 0 012 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.09 7.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+    <span class="call-text">872-222-1326</span>
+  </div>
+</a>
+
+<script>
+function showPage(id,el){
+  document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  document.querySelectorAll('.nav-link').forEach(a=>a.classList.remove('active'));
+  if(el&&el.classList){el.classList.add('active');}
+  else{document.querySelectorAll('.nav-link').forEach(a=>{if(a.getAttribute('onclick')&&a.getAttribute('onclick').includes("'"+id+"'"))a.classList.add('active');});}
+  window.scrollTo({top:0,behavior:'smooth'});
+}
+function toggleMenu(){
+  document.getElementById('hamburger').classList.toggle('open');
+  document.getElementById('mobileNav').classList.toggle('open');
+}
+function toggleFaq(el){
+  var ans=el.nextElementSibling;
+  var isOpen=el.classList.contains('open');
+  document.querySelectorAll('.faq-q').forEach(q=>{q.classList.remove('open');q.nextElementSibling.classList.remove('open');});
+  if(!isOpen){el.classList.add('open');ans.classList.add('open');}
+}
+function submitForm(){
+  var f=document.getElementById('fname').value.trim(),
+      l=document.getElementById('lname').value.trim(),
+      e=document.getElementById('email').value.trim(),
+      p=document.getElementById('phone').value.trim();
+  if(!f||!l||!e||!p){alert('Please fill in your name, phone number, and email address.');return;}
+  document.getElementById('successMsg').style.display='block';
+  ['fname','lname','email','phone','msg'].forEach(function(id){var el=document.getElementById(id);if(el)el.value='';});
+  var st=document.getElementById('svc');if(st)st.selectedIndex=0;
+}
+</script>
+</body>
+</html>
